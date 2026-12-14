@@ -1,0 +1,13 @@
+{
+  "seed": 710901,
+  "cases": 1000,
+  "fixed_7": 236,
+  "valid_actions": 3641,
+  "distinct_pairs": 717,
+  "sha256": {
+    "answers.jsonl": "e0a54c1fad22199ee0ab6597316e48653fd1f7825f2097e85f5bda9023805e34",
+    "cases.jsonl": "5b79111796c7615770db8bc5f7f6266fd092ceeeb4f49242594c7be8c295a444",
+    "direct.jsonl": "0fe005e476e4dda9285835af80807a7a35c5c11aaa90961df8fc3892c69cc97a",
+    "guided.jsonl": "0ecb0cd237c32b74138745304025df29f470a2390d271317545ca47bc927e998"
+  }
+}
